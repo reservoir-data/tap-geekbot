@@ -62,7 +62,7 @@ preview = true
 [tool.ruff]
 line-length = 120
 src = [
-  "tap_geekbot",
+  "src",
   "tests",
 ]
 preview = true
@@ -124,7 +124,7 @@ env_list = [
 [tool.tox.env.dependencies]
 description = "check for unused, missing and transitive dependencies"
 dependency_groups = [ "dev" ]
-commands = [ [ "deptry", "." ] ]
+commands = [ [ "deptry", "src" ] ]
 labels = [ "check" ]
 [tool.tox.env.test]
 description = "run tests on Python {py_dot_ver}"
@@ -134,7 +134,7 @@ description = "type checks"
 dependency_groups = [ "testing", "typing" ]
 commands = [
   [ "ty", "check" ],
-  [ "mypy", "tap_geekbot", "tests" ],
+  [ "mypy", "src", "tests" ],
 ]
 labels = [ "check" ]
 [tool.tox.env_run_base]
